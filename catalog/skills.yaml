@@ -17,8 +17,8 @@ repositories:
   anthropics/skills:
     url: https://github.com/anthropics/skills
     default_branch: main
-    stars: 183842
-    stars_updated_at: '2026-10-26T08:55:30Z'
+    stars: 207056
+    stars_updated_at: '2026-12-11T19:33:28Z'
     updated_at: '2026-10-21T05:36:21Z'
     pushed_at: '2026-10-09T18:45:52Z'
     license:
@@ -39,8 +39,8 @@ repositories:
   nextlevelbuilder/ui-ux-pro-max-skill:
     url: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
     default_branch: main
-    stars: 140564
-    stars_updated_at: '2026-10-26T08:55:30Z'
+    stars: 162552
+    stars_updated_at: '2026-12-11T19:33:28Z'
     updated_at: '2026-10-21T05:36:03Z'
     pushed_at: '2026-10-15T02:04:34Z'
     license:
@@ -59,8 +59,8 @@ repositories:
   addyosmani/agent-skills:
     url: https://github.com/addyosmani/agent-skills
     default_branch: main
-    stars: 110602
-    stars_updated_at: '2026-10-26T08:55:30Z'
+    stars: 124188
+    stars_updated_at: '2026-12-11T19:33:28Z'
     updated_at: '2026-10-21T05:38:33Z'
     pushed_at: '2026-10-13T20:24:07Z'
     license:
@@ -80,8 +80,8 @@ repositories:
   pbakaus/impeccable:
     url: https://github.com/pbakaus/impeccable
     default_branch: main
-    stars: 88254
-    stars_updated_at: '2026-10-26T08:55:30Z'
+    stars: 125386
+    stars_updated_at: '2026-12-11T19:33:28Z'
     updated_at: '2026-10-21T05:37:19Z'
     pushed_at: '2026-10-21T03:11:42Z'
     license:
@@ -100,8 +100,8 @@ repositories:
   mattpocock/skills:
     url: https://github.com/mattpocock/skills
     default_branch: main
-    stars: 303536
-    stars_updated_at: '2026-10-26T08:55:30Z'
+    stars: 344967
+    stars_updated_at: '2026-12-11T19:33:28Z'
     updated_at: '2026-10-21T05:37:29Z'
     pushed_at: '2026-10-19T15:52:15Z'
     license:
@@ -120,8 +120,8 @@ repositories:
   alirezarezvani/claude-skills:
     url: https://github.com/alirezarezvani/claude-skills
     default_branch: main
-    stars: 28735
-    stars_updated_at: '2026-10-26T08:55:30Z'
+    stars: 31177
+    stars_updated_at: '2026-12-11T19:33:28Z'
     updated_at: '2026-10-21T05:10:56Z'
     pushed_at: '2026-08-30T09:46:16Z'
     license:
@@ -141,8 +141,8 @@ repositories:
   google/skills:
     url: https://github.com/google/skills
     default_branch: main
-    stars: 21580
-    stars_updated_at: '2026-10-26T08:55:30Z'
+    stars: 25962
+    stars_updated_at: '2026-12-11T19:33:28Z'
     updated_at: '2026-10-21T04:35:44Z'
     pushed_at: '2026-10-20T21:04:39Z'
     license:
@@ -161,8 +161,8 @@ repositories:
   multica-ai/andrej-karpathy-skills:
     url: https://github.com/multica-ai/andrej-karpathy-skills
     default_branch: main
-    stars: 224055
-    stars_updated_at: '2026-10-26T08:55:30Z'
+    stars: 240062
+    stars_updated_at: '2026-12-11T19:33:28Z'
     updated_at: '2026-10-21T05:38:31Z'
     pushed_at: '2026-04-20T10:05:04Z'
     license:
@@ -274,52 +274,6 @@ skills:
     is not certified.'
   review_notes_zh: 核实 .claude/skills/ui-ux-pro-max/SKILL.md 为仓库内开发版本；src/ui-ux-pro-max 保存源数据和模板，上游推荐 CLI
     安装。当前包名为 ui-ux-pro-max-cli，上游已说明旧 uipro-cli 版本过时。 后续复查：已在隔离项目执行安装，限定范围的冒烟/人工演练证据另附链接，未认证对照实验中的效果提升。
-- id: frontend-ui-engineering
-  name: Frontend UI Engineering
-  category: frontend
-  description: Component architecture, responsive layouts, state management, and accessible UI.
-  description_zh: 涵盖组件架构、响应式布局、状态管理与无障碍界面。
-  repository: addyosmani/agent-skills
-  skill_path: skills/frontend-ui-engineering/SKILL.md
-  skill_url: https://github.com/addyosmani/agent-skills/blob/main/skills/frontend-ui-engineering/SKILL.md
-  upstream_name: frontend-ui-engineering
-  source_commit: 3e1e0a2db595ab2abe89b1204f7eabb67a24eb90
-  skill_updated_at: '2026-10-03T15:35:42Z'
-  tags:
-  - frontend
-  - components
-  - accessibility
-  use_cases:
-  - Build composable UI components.
-  - Review state boundaries, responsive behavior, and accessibility.
-  use_cases_zh:
-  - 构建可组合的界面组件。
-  - 检查状态边界、响应式行为与无障碍要求。
-  install:
-    command: '/plugin marketplace add addyosmani/agent-skills
-
-      /plugin install agent-skills@addy-agent-skills'
-    documentation_url: https://github.com/addyosmani/agent-skills#quick-start
-    notes: Enter in Claude Code. The full plugin was installed in a disposable project with Claude Code
-      2.1.306 and repository-level references were confirmed present. Individual-skill copies can omit
-      those references; see the installation report for exact tested scope.
-    notes_zh: 在 Claude Code 内输入。已用 Claude Code 2.1.306 在临时项目安装完整插件，并确认仓库级参考资料存在。单 Skill 复制可能缺少这些资料；实测范围见安装报告。
-  verification:
-    metadata: true
-    installation: true
-    installation_tested: true
-    effectiveness: false
-    last_reviewed: '2026-10-21T07:07:38Z'
-    test_report_url: null
-    installation_test_report_url: https://github.com/wenjiajun-wn/DevSkill-Hub/blob/main/docs/evaluations/installation-smoke.md#frontend-ui-engineering
-    smoke_scope: manual-walkthrough
-    smoke_report_url: https://github.com/wenjiajun-wn/DevSkill-Hub/blob/main/docs/evaluations/functional-smoke.md#frontend-ui-engineering
-  review_notes: 'Confirmed skills/frontend-ui-engineering/SKILL.md. Upstream documents repository-level
-    npx installation and warns that individual-skill installs omit shared repository references. Initial
-    content review preceded installation testing. Follow-up: installation executed in an isolated project;
-    bounded manual-walkthrough evidence is linked separately. Comparative effectiveness is not certified.'
-  review_notes_zh: 核实路径 skills/frontend-ui-engineering/SKILL.md。上游明确记录仓库级 npx 安装，同时提醒单 Skill 安装可能缺少共享参考资料。初次内容审查早于安装实测。
-    后续复查：已在隔离项目执行安装，限定范围的冒烟/人工演练证据另附链接，未认证对照实验中的效果提升。
 - id: impeccable
   name: Impeccable
   category: frontend
@@ -368,6 +322,52 @@ skills:
     tool-smoke evidence is linked separately. Comparative effectiveness is not certified.'
   review_notes_zh: 使用当前统一入口 .agents/skills/impeccable/SKILL.md，审查、评议、打磨和动效等能力通过此 Skill 的子命令提供，没有假定旧 frontend-design
     路径仍然适用。 后续复查：已在隔离项目执行安装，限定范围的冒烟/人工演练证据另附链接，未认证对照实验中的效果提升。
+- id: frontend-ui-engineering
+  name: Frontend UI Engineering
+  category: frontend
+  description: Component architecture, responsive layouts, state management, and accessible UI.
+  description_zh: 涵盖组件架构、响应式布局、状态管理与无障碍界面。
+  repository: addyosmani/agent-skills
+  skill_path: skills/frontend-ui-engineering/SKILL.md
+  skill_url: https://github.com/addyosmani/agent-skills/blob/main/skills/frontend-ui-engineering/SKILL.md
+  upstream_name: frontend-ui-engineering
+  source_commit: 3e1e0a2db595ab2abe89b1204f7eabb67a24eb90
+  skill_updated_at: '2026-10-03T15:35:42Z'
+  tags:
+  - frontend
+  - components
+  - accessibility
+  use_cases:
+  - Build composable UI components.
+  - Review state boundaries, responsive behavior, and accessibility.
+  use_cases_zh:
+  - 构建可组合的界面组件。
+  - 检查状态边界、响应式行为与无障碍要求。
+  install:
+    command: '/plugin marketplace add addyosmani/agent-skills
+
+      /plugin install agent-skills@addy-agent-skills'
+    documentation_url: https://github.com/addyosmani/agent-skills#quick-start
+    notes: Enter in Claude Code. The full plugin was installed in a disposable project with Claude Code
+      2.1.306 and repository-level references were confirmed present. Individual-skill copies can omit
+      those references; see the installation report for exact tested scope.
+    notes_zh: 在 Claude Code 内输入。已用 Claude Code 2.1.306 在临时项目安装完整插件，并确认仓库级参考资料存在。单 Skill 复制可能缺少这些资料；实测范围见安装报告。
+  verification:
+    metadata: true
+    installation: true
+    installation_tested: true
+    effectiveness: false
+    last_reviewed: '2026-10-21T07:07:38Z'
+    test_report_url: null
+    installation_test_report_url: https://github.com/wenjiajun-wn/DevSkill-Hub/blob/main/docs/evaluations/installation-smoke.md#frontend-ui-engineering
+    smoke_scope: manual-walkthrough
+    smoke_report_url: https://github.com/wenjiajun-wn/DevSkill-Hub/blob/main/docs/evaluations/functional-smoke.md#frontend-ui-engineering
+  review_notes: 'Confirmed skills/frontend-ui-engineering/SKILL.md. Upstream documents repository-level
+    npx installation and warns that individual-skill installs omit shared repository references. Initial
+    content review preceded installation testing. Follow-up: installation executed in an isolated project;
+    bounded manual-walkthrough evidence is linked separately. Comparative effectiveness is not certified.'
+  review_notes_zh: 核实路径 skills/frontend-ui-engineering/SKILL.md。上游明确记录仓库级 npx 安装，同时提醒单 Skill 安装可能缺少共享参考资料。初次内容审查早于安装实测。
+    后续复查：已在隔离项目执行安装，限定范围的冒烟/人工演练证据另附链接，未认证对照实验中的效果提升。
 - id: domain-modeling
   name: Domain Modeling
   category: backend

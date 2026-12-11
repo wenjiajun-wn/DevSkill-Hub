@@ -6,10 +6,10 @@
 
 | Rank | Skill | Description | Repository Stars | Install |
 | ---: | --- | --- | ---: | --- |
-| 1 | [Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) | Distinctive visual direction, typography, and intentional interface design. | [183.8k](https://github.com/anthropics/skills) | [Install](frontend.md#frontend-design) |
-| 2 | [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-ux-pro-max/SKILL.md) | Searchable design guidance for palettes, typography, accessibility, and frontend stacks. | [140.6k](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | [Install](frontend.md#ui-ux-pro-max) |
-| 3 | [Frontend UI Engineering](https://github.com/addyosmani/agent-skills/blob/main/skills/frontend-ui-engineering/SKILL.md) | Component architecture, responsive layouts, state management, and accessible UI. | [110.6k](https://github.com/addyosmani/agent-skills) | [Install](frontend.md#frontend-ui-engineering) |
-| 4 | [Impeccable](https://github.com/pbakaus/impeccable/blob/main/.agents/skills/impeccable/SKILL.md) | Audit, critique, polish, and animate interfaces with a focused design workflow. | [88.3k](https://github.com/pbakaus/impeccable) | [Install](frontend.md#impeccable) |
+| 1 | [Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) | Distinctive visual direction, typography, and intentional interface design. | [207.1k](https://github.com/anthropics/skills) | [Install](frontend.md#frontend-design) |
+| 2 | [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-ux-pro-max/SKILL.md) | Searchable design guidance for palettes, typography, accessibility, and frontend stacks. | [162.6k](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | [Install](frontend.md#ui-ux-pro-max) |
+| 3 | [Impeccable](https://github.com/pbakaus/impeccable/blob/main/.agents/skills/impeccable/SKILL.md) | Audit, critique, polish, and animate interfaces with a focused design workflow. | [125.4k](https://github.com/pbakaus/impeccable) | [Install](frontend.md#impeccable) |
+| 4 | [Frontend UI Engineering](https://github.com/addyosmani/agent-skills/blob/main/skills/frontend-ui-engineering/SKILL.md) | Component architecture, responsive layouts, state management, and accessible UI. | [124.2k](https://github.com/addyosmani/agent-skills) | [Install](frontend.md#frontend-ui-engineering) |
 
 Repository stars are snapshots. Each entry records its own observation and review dates.
 
@@ -25,7 +25,7 @@ Distinctive visual direction, typography, and intentional interface design.
 
 **Source / 来源:** [anthropics/skills](https://github.com/anthropics/skills) · [SKILL.md](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) · [reviewed revision](https://github.com/anthropics/skills/blob/41bbe19d1a1a7eaab5e7bb9050a417e5c6cffc8f/skills/frontend-design/SKILL.md)
 
-**Stars:** 183842 · **Observed (UTC):** 2026-10-26T08:55:30Z
+**Stars:** 207056 · **Observed (UTC):** 2026-12-11T19:33:28Z
 
 **License:** [Apache-2.0](https://github.com/anthropics/skills/blob/main/skills/frontend-design/LICENSE.txt) (indexed skill only). Frontend Design has a file-level Apache-2.0 license. The repository includes other skills with different terms; its API license field is null.
 
@@ -70,7 +70,7 @@ Searchable design guidance for palettes, typography, accessibility, and frontend
 
 **Source / 来源:** [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · [SKILL.md](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-ux-pro-max/SKILL.md) · [reviewed revision](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/a38d04c3d5c298c851dbe5e6ee1965ee3de42cb5/.claude/skills/ui-ux-pro-max/SKILL.md)
 
-**Stars:** 140564 · **Observed (UTC):** 2026-10-26T08:55:30Z
+**Stars:** 162552 · **Observed (UTC):** 2026-12-11T19:33:28Z
 
 **License:** [MIT](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/LICENSE) (repository default). Repository LICENSE inspected; check any file-level or bundled third-party notices before reuse.
 
@@ -105,51 +105,6 @@ Verified .claude/skills/ui-ux-pro-max/SKILL.md as the committed development copy
 
 核实 .claude/skills/ui-ux-pro-max/SKILL.md 为仓库内开发版本；src/ui-ux-pro-max 保存源数据和模板，上游推荐 CLI 安装。当前包名为 ui-ux-pro-max-cli，上游已说明旧 uipro-cli 版本过时。 后续复查：已在隔离项目执行安装，限定范围的冒烟/人工演练证据另附链接，未认证对照实验中的效果提升。
 
-<a id="frontend-ui-engineering"></a>
-
-## Frontend UI Engineering
-
-Component architecture, responsive layouts, state management, and accessible UI.
-
-涵盖组件架构、响应式布局、状态管理与无障碍界面。
-
-**Source / 来源:** [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) · [SKILL.md](https://github.com/addyosmani/agent-skills/blob/main/skills/frontend-ui-engineering/SKILL.md) · [reviewed revision](https://github.com/addyosmani/agent-skills/blob/3e1e0a2db595ab2abe89b1204f7eabb67a24eb90/skills/frontend-ui-engineering/SKILL.md)
-
-**Stars:** 110602 · **Observed (UTC):** 2026-10-26T08:55:30Z
-
-**License:** [MIT](https://github.com/addyosmani/agent-skills/blob/main/LICENSE) (repository default). Repository LICENSE inspected; check any file-level or bundled third-party notices before reuse.
-
-**Skill last modified (UTC):** 2026-10-03T15:35:42Z · **Reviewed (UTC):** 2026-10-21T07:07:38Z
-
-**Use when / 适用场景**
-
-- Build composable UI components.
-- Review state boundaries, responsive behavior, and accessibility.
-
-- 构建可组合的界面组件。
-- 检查状态边界、响应式行为与无障碍要求。
-
-**Install / 安装**
-
-```text
-/plugin marketplace add addyosmani/agent-skills
-/plugin install agent-skills@addy-agent-skills
-```
-
-[Upstream instructions / 上游安装说明](https://github.com/addyosmani/agent-skills#quick-start)
-
-Enter in Claude Code. The full plugin was installed in a disposable project with Claude Code 2.1.306 and repository-level references were confirmed present. Individual-skill copies can omit those references; see the installation report for exact tested scope.
-
-在 Claude Code 内输入。已用 Claude Code 2.1.306 在临时项目安装完整插件，并确认仓库级参考资料存在。单 Skill 复制可能缺少这些资料；实测范围见安装报告。
-
-**Verification:** metadata reviewed: yes; install instructions reviewed: yes; installation executed: yes; effectiveness tested: no.
-
-[Installation evidence / 安装实测](https://github.com/wenjiajun-wn/DevSkill-Hub/blob/main/docs/evaluations/installation-smoke.md#frontend-ui-engineering) · [Scoped manual-walkthrough evidence / 限定范围评估](https://github.com/wenjiajun-wn/DevSkill-Hub/blob/main/docs/evaluations/functional-smoke.md#frontend-ui-engineering)
-
-Confirmed skills/frontend-ui-engineering/SKILL.md. Upstream documents repository-level npx installation and warns that individual-skill installs omit shared repository references. Initial content review preceded installation testing. Follow-up: installation executed in an isolated project; bounded manual-walkthrough evidence is linked separately. Comparative effectiveness is not certified.
-
-核实路径 skills/frontend-ui-engineering/SKILL.md。上游明确记录仓库级 npx 安装，同时提醒单 Skill 安装可能缺少共享参考资料。初次内容审查早于安装实测。 后续复查：已在隔离项目执行安装，限定范围的冒烟/人工演练证据另附链接，未认证对照实验中的效果提升。
-
 <a id="impeccable"></a>
 
 ## Impeccable
@@ -160,7 +115,7 @@ Audit, critique, polish, and animate interfaces with a focused design workflow.
 
 **Source / 来源:** [pbakaus/impeccable](https://github.com/pbakaus/impeccable) · [SKILL.md](https://github.com/pbakaus/impeccable/blob/main/.agents/skills/impeccable/SKILL.md) · [reviewed revision](https://github.com/pbakaus/impeccable/blob/aeeb3d8c30b5f95aeeb3e893b0f1a308af8fdb8f/.agents/skills/impeccable/SKILL.md)
 
-**Stars:** 88254 · **Observed (UTC):** 2026-10-26T08:55:30Z
+**Stars:** 125386 · **Observed (UTC):** 2026-12-11T19:33:28Z
 
 **License:** [Apache-2.0](https://github.com/pbakaus/impeccable/blob/main/LICENSE) (repository default). Repository LICENSE inspected; check any file-level or bundled third-party notices before reuse.
 
@@ -194,3 +149,48 @@ Enter in Claude Code. This documented plugin method passed the isolated installa
 Indexed the current unified impeccable skill at .agents/skills/impeccable/SKILL.md. The project now exposes audit, critique, polish, animate and other commands through this skill; older frontend-design paths are not assumed. Follow-up: installation executed in an isolated project; bounded tool-smoke evidence is linked separately. Comparative effectiveness is not certified.
 
 使用当前统一入口 .agents/skills/impeccable/SKILL.md，审查、评议、打磨和动效等能力通过此 Skill 的子命令提供，没有假定旧 frontend-design 路径仍然适用。 后续复查：已在隔离项目执行安装，限定范围的冒烟/人工演练证据另附链接，未认证对照实验中的效果提升。
+
+<a id="frontend-ui-engineering"></a>
+
+## Frontend UI Engineering
+
+Component architecture, responsive layouts, state management, and accessible UI.
+
+涵盖组件架构、响应式布局、状态管理与无障碍界面。
+
+**Source / 来源:** [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) · [SKILL.md](https://github.com/addyosmani/agent-skills/blob/main/skills/frontend-ui-engineering/SKILL.md) · [reviewed revision](https://github.com/addyosmani/agent-skills/blob/3e1e0a2db595ab2abe89b1204f7eabb67a24eb90/skills/frontend-ui-engineering/SKILL.md)
+
+**Stars:** 124188 · **Observed (UTC):** 2026-12-11T19:33:28Z
+
+**License:** [MIT](https://github.com/addyosmani/agent-skills/blob/main/LICENSE) (repository default). Repository LICENSE inspected; check any file-level or bundled third-party notices before reuse.
+
+**Skill last modified (UTC):** 2026-10-03T15:35:42Z · **Reviewed (UTC):** 2026-10-21T07:07:38Z
+
+**Use when / 适用场景**
+
+- Build composable UI components.
+- Review state boundaries, responsive behavior, and accessibility.
+
+- 构建可组合的界面组件。
+- 检查状态边界、响应式行为与无障碍要求。
+
+**Install / 安装**
+
+```text
+/plugin marketplace add addyosmani/agent-skills
+/plugin install agent-skills@addy-agent-skills
+```
+
+[Upstream instructions / 上游安装说明](https://github.com/addyosmani/agent-skills#quick-start)
+
+Enter in Claude Code. The full plugin was installed in a disposable project with Claude Code 2.1.306 and repository-level references were confirmed present. Individual-skill copies can omit those references; see the installation report for exact tested scope.
+
+在 Claude Code 内输入。已用 Claude Code 2.1.306 在临时项目安装完整插件，并确认仓库级参考资料存在。单 Skill 复制可能缺少这些资料；实测范围见安装报告。
+
+**Verification:** metadata reviewed: yes; install instructions reviewed: yes; installation executed: yes; effectiveness tested: no.
+
+[Installation evidence / 安装实测](https://github.com/wenjiajun-wn/DevSkill-Hub/blob/main/docs/evaluations/installation-smoke.md#frontend-ui-engineering) · [Scoped manual-walkthrough evidence / 限定范围评估](https://github.com/wenjiajun-wn/DevSkill-Hub/blob/main/docs/evaluations/functional-smoke.md#frontend-ui-engineering)
+
+Confirmed skills/frontend-ui-engineering/SKILL.md. Upstream documents repository-level npx installation and warns that individual-skill installs omit shared repository references. Initial content review preceded installation testing. Follow-up: installation executed in an isolated project; bounded manual-walkthrough evidence is linked separately. Comparative effectiveness is not certified.
+
+核实路径 skills/frontend-ui-engineering/SKILL.md。上游明确记录仓库级 npx 安装，同时提醒单 Skill 安装可能缺少共享参考资料。初次内容审查早于安装实测。 后续复查：已在隔离项目执行安装，限定范围的冒烟/人工演练证据另附链接，未认证对照实验中的效果提升。

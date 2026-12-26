@@ -6,8 +6,8 @@ Repository metadata was read from the public GitHub REST API; SKILL.md frontmatt
 | --- | --- | --- | --- | --- | --- | --- |
 | [Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) | frontend | [41bbe19](https://github.com/anthropics/skills/blob/41bbe19d1a1a7eaab5e7bb9050a417e5c6cffc8f/skills/frontend-design/SKILL.md) | yes | yes | yes | no |
 | [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-ux-pro-max/SKILL.md) | frontend | [a38d04c](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/a38d04c3d5c298c851dbe5e6ee1965ee3de42cb5/.claude/skills/ui-ux-pro-max/SKILL.md) | yes | yes | yes | no |
-| [Frontend UI Engineering](https://github.com/addyosmani/agent-skills/blob/main/skills/frontend-ui-engineering/SKILL.md) | frontend | [3e1e0a2](https://github.com/addyosmani/agent-skills/blob/3e1e0a2db595ab2abe89b1204f7eabb67a24eb90/skills/frontend-ui-engineering/SKILL.md) | yes | yes | yes | no |
 | [Impeccable](https://github.com/pbakaus/impeccable/blob/main/.agents/skills/impeccable/SKILL.md) | frontend | [aeeb3d8](https://github.com/pbakaus/impeccable/blob/aeeb3d8c30b5f95aeeb3e893b0f1a308af8fdb8f/.agents/skills/impeccable/SKILL.md) | yes | yes | yes | no |
+| [Frontend UI Engineering](https://github.com/addyosmani/agent-skills/blob/main/skills/frontend-ui-engineering/SKILL.md) | frontend | [3e1e0a2](https://github.com/addyosmani/agent-skills/blob/3e1e0a2db595ab2abe89b1204f7eabb67a24eb90/skills/frontend-ui-engineering/SKILL.md) | yes | yes | yes | no |
 | [Domain Modeling](https://github.com/mattpocock/skills/blob/main/skills/engineering/domain-modeling/SKILL.md) | backend | [d80fa0f](https://github.com/mattpocock/skills/blob/d80fa0f4ebe0c5714af0adf8670336065233ecc6/skills/engineering/domain-modeling/SKILL.md) | yes | yes | yes | no |
 | [API and Interface Design](https://github.com/addyosmani/agent-skills/blob/main/skills/api-and-interface-design/SKILL.md) | backend | [5f78656](https://github.com/addyosmani/agent-skills/blob/5f7865623e92bba6462e2ee5c3c629998d4e0ddf/skills/api-and-interface-design/SKILL.md) | yes | yes | yes | no |
 | [API Design Reviewer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/api-design-reviewer/SKILL.md) | backend | [aecfb8e](https://github.com/alirezarezvani/claude-skills/blob/aecfb8e0bb71dbf1413082f86b33a5c4c9b8f416/engineering/skills/api-design-reviewer/SKILL.md) | yes | yes | yes | no |
@@ -33,14 +33,6 @@ Verified .claude/skills/ui-ux-pro-max/SKILL.md as the committed development copy
 
 Reviewed: 2026-10-21T07:07:38Z. [Install evidence](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#installation).
 
-### Frontend UI Engineering
-
-Confirmed skills/frontend-ui-engineering/SKILL.md. Upstream documents repository-level npx installation and warns that individual-skill installs omit shared repository references. Initial content review preceded installation testing. Follow-up: installation executed in an isolated project; bounded manual-walkthrough evidence is linked separately. Comparative effectiveness is not certified.
-
-核实路径 skills/frontend-ui-engineering/SKILL.md。上游明确记录仓库级 npx 安装，同时提醒单 Skill 安装可能缺少共享参考资料。初次内容审查早于安装实测。 后续复查：已在隔离项目执行安装，限定范围的冒烟/人工演练证据另附链接，未认证对照实验中的效果提升。
-
-Reviewed: 2026-10-21T07:07:38Z. [Install evidence](https://github.com/addyosmani/agent-skills#quick-start).
-
 ### Impeccable
 
 Indexed the current unified impeccable skill at .agents/skills/impeccable/SKILL.md. The project now exposes audit, critique, polish, animate and other commands through this skill; older frontend-design paths are not assumed. Follow-up: installation executed in an isolated project; bounded tool-smoke evidence is linked separately. Comparative effectiveness is not certified.
@@ -48,6 +40,14 @@ Indexed the current unified impeccable skill at .agents/skills/impeccable/SKILL.
 使用当前统一入口 .agents/skills/impeccable/SKILL.md，审查、评议、打磨和动效等能力通过此 Skill 的子命令提供，没有假定旧 frontend-design 路径仍然适用。 后续复查：已在隔离项目执行安装，限定范围的冒烟/人工演练证据另附链接，未认证对照实验中的效果提升。
 
 Reviewed: 2026-10-21T07:07:38Z. [Install evidence](https://github.com/pbakaus/impeccable#installation).
+
+### Frontend UI Engineering
+
+Confirmed skills/frontend-ui-engineering/SKILL.md. Upstream documents repository-level npx installation and warns that individual-skill installs omit shared repository references. Initial content review preceded installation testing. Follow-up: installation executed in an isolated project; bounded manual-walkthrough evidence is linked separately. Comparative effectiveness is not certified.
+
+核实路径 skills/frontend-ui-engineering/SKILL.md。上游明确记录仓库级 npx 安装，同时提醒单 Skill 安装可能缺少共享参考资料。初次内容审查早于安装实测。 后续复查：已在隔离项目执行安装，限定范围的冒烟/人工演练证据另附链接，未认证对照实验中的效果提升。
+
+Reviewed: 2026-10-21T07:07:38Z. [Install evidence](https://github.com/addyosmani/agent-skills#quick-start).
 
 ### Domain Modeling
 
